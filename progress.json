@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:01:10.987Z",
+  "generated_at": "2027-01-01T16:10:55.097Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -126,6 +126,19 @@
       "path": "problems/1279-tensor-puzzle-compress-keep-true-positions",
       "first_solved_at": "2027-01-01T16:01:09.754Z",
       "last_pushed_at": "2027-01-01T16:01:09.754Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:1281": {
+      "kind": "problem",
+      "id": "1281",
+      "title": "Tensor Puzzle: Sequence Mask by Lengths",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1281",
+      "path": "problems/1281-tensor-puzzle-sequence-mask-by-lengths",
+      "first_solved_at": "2027-01-01T16:10:54.340Z",
+      "last_pushed_at": "2027-01-01T16:10:54.340Z",
       "language": "python",
       "lines": 8
     }
